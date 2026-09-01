@@ -5,8 +5,6 @@ Senior Software Engineer / Full-Stack Engineer building scalable products and br
 Currently building an LLM-powered legal-tech UI at **Appfabs Incorporation**, working on the LexisNexis litigation and transactional platform: architecting micro frontends (Module Federation), integrating AI/LLM services into production workflows, and building compliance-review tooling.
 
 - Portfolio: [anish0714.github.io/portfolio-website](https://anish0714.github.io/portfolio-website/)
-- LinkedIn: [anish-dandekar-73b907143](https://www.linkedin.com/in/anish-dandekar-73b907143/)
-- Email: [dandekaranish@gmail.com](mailto:dandekaranish@gmail.com)
 
 #### Tech Stack
 
